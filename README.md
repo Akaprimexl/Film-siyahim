@@ -1,6 +1,7 @@
 # Film siyahım - Komponentlər və props
 
 Expo və React Native ilə telefonda işləyən film siyahısı. Dərs 8-in komponent və props tapşırıqlarını yerinə yetirir.
+![Uploading download.gif…]()
 
 ## Funksiyalar
 
