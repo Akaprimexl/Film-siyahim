@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Film Siyahim",
+    "slug": "film-siyahim-components-props",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "filmsiyahim",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true }
+  }
+}
